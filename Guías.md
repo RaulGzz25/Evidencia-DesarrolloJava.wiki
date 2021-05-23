@@ -1,0 +1,1 @@
+Para poder utilizar el programa de manera correcta se debe de tener instalado el software más reciente de java, una vez hecho, se descarga el programa desde esta página y se abre utilizando el software de java deseado. se debe de revisar que el software encuentre la carpeta del sistema que se desea correr.
